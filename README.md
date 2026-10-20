@@ -1,3 +1,3 @@
 # Calculator Lab Project
 ## How to run it
-Coming in week 3
+Run: python3 calculator.py
