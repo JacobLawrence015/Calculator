@@ -1,8 +1,8 @@
 name: Calculator CI
 
 on:
-  main
-    branches:pull_request
+  pull_request
+    branches:main
   tests
 
 permissions:
